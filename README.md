@@ -6,26 +6,24 @@
 
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SS-Amir&theme=tokyonight&animation=load)
 <!--
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SS-Amir&theme=tokyonight&animation=load)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SS-Amir&theme=tokyonight&animation=load)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SS-Amir&theme=tokyonight&animation=load)
 -->
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=SS-Amir&theme=tokyonight&hide_border=true)
-
-![line](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=SS-Amir&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 <!--
 [![Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/PiyushSuthar/github-readme-quotes)
 -->
 
 <!--
-## Skills
-![My Skills](https://skillicons.dev/icons?i=c,cpp,py,django,qt,wordpress,ps,pr&theme=light&perline=8)
--->
+<div align="left">
+<h2>Skills</h2>
+</div>
 
-<!--
-![](./profile-3d-contrib/profile-night-rainbow.svg)
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,py,django,qt,wordpress,github,ps,pr)](https://skillicons.dev)
 -->
+![line](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2)
 
 <div>
   <picture>
