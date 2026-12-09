@@ -21,7 +21,7 @@
 <h2>Skills</h2>
 </div>
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,py,django,qt,wordpress,github,ps,pr)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,py,django,mysql,qt,wordpress,github,ps,pr)](https://skillicons.dev)
 -->
 ![line](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2)
 
